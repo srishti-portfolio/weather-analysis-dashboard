@@ -1,5 +1,4 @@
 ﻿city,state_ut,region,obs_date,temp_mean_c,temp_7d_avg_c,precip_mm
-Agartala,Tripura,Northeast,2026-08-05,26.0,27.3,47.0
 Agartala,Tripura,Northeast,2026-08-06,26.0,27.3,23.6
 Agartala,Tripura,Northeast,2026-08-07,27.2,27.2,9.8
 Agartala,Tripura,Northeast,2026-08-08,27.2,27.0,18.2
@@ -119,7 +118,7 @@ Agartala,Tripura,Northeast,2026-11-29,22.6,22.6,0.0
 Agartala,Tripura,Northeast,2026-11-30,23.0,22.4,0.0
 Agartala,Tripura,Northeast,2026-12-01,21.9,22.2,0.0
 Agartala,Tripura,Northeast,2026-12-02,21.0,22.1,0.0
-Aizawl,Mizoram,Northeast,2026-08-05,20.5,21.8,33.8
+Agartala,Tripura,Northeast,2026-12-03,21.1,22.0,0.0
 Aizawl,Mizoram,Northeast,2026-08-06,20.1,21.6,54.7
 Aizawl,Mizoram,Northeast,2026-08-07,22.2,21.5,5.3
 Aizawl,Mizoram,Northeast,2026-08-08,22.1,21.5,18.9
@@ -239,7 +238,7 @@ Aizawl,Mizoram,Northeast,2026-11-29,16.2,16.3,0.0
 Aizawl,Mizoram,Northeast,2026-11-30,16.4,16.1,0.0
 Aizawl,Mizoram,Northeast,2026-12-01,15.9,16.0,0.0
 Aizawl,Mizoram,Northeast,2026-12-02,15.4,15.9,0.0
-Amaravati,Andhra Pradesh,South,2026-08-05,30.7,30.1,2.2
+Aizawl,Mizoram,Northeast,2026-12-03,14.6,15.7,0.0
 Amaravati,Andhra Pradesh,South,2026-08-06,30.6,30.3,2.1
 Amaravati,Andhra Pradesh,South,2026-08-07,29.9,30.4,0.5
 Amaravati,Andhra Pradesh,South,2026-08-08,29.9,30.4,1.8
@@ -359,7 +358,7 @@ Amaravati,Andhra Pradesh,South,2026-11-29,24.3,26.1,0.0
 Amaravati,Andhra Pradesh,South,2026-11-30,25.1,25.8,0.0
 Amaravati,Andhra Pradesh,South,2026-12-01,25.6,25.6,0.5
 Amaravati,Andhra Pradesh,South,2026-12-02,26.2,25.6,4.4
-Bengaluru,Karnataka,South,2026-08-05,22.8,23.5,9.5
+Amaravati,Andhra Pradesh,South,2026-12-03,26.2,25.6,0.0
 Bengaluru,Karnataka,South,2026-08-06,22.5,23.3,16.2
 Bengaluru,Karnataka,South,2026-08-07,22.1,23.0,16.8
 Bengaluru,Karnataka,South,2026-08-08,22.9,23.0,4.1
@@ -479,7 +478,7 @@ Bengaluru,Karnataka,South,2026-11-29,21.9,23.0,0.0
 Bengaluru,Karnataka,South,2026-11-30,21.1,22.5,0.0
 Bengaluru,Karnataka,South,2026-12-01,21.7,22.3,0.0
 Bengaluru,Karnataka,South,2026-12-02,22.4,22.4,0.5
-Bhopal,Madhya Pradesh,Central,2026-08-05,26.8,26.4,2.5
+Bengaluru,Karnataka,South,2026-12-03,22.7,22.3,0.0
 Bhopal,Madhya Pradesh,Central,2026-08-06,26.7,26.4,1.8
 Bhopal,Madhya Pradesh,Central,2026-08-07,25.5,26.3,5.7
 Bhopal,Madhya Pradesh,Central,2026-08-08,25.4,26.2,12.5
@@ -599,7 +598,7 @@ Bhopal,Madhya Pradesh,Central,2026-11-29,19.1,20.5,0.0
 Bhopal,Madhya Pradesh,Central,2026-11-30,18.7,20.1,0.0
 Bhopal,Madhya Pradesh,Central,2026-12-01,19.0,19.8,0.0
 Bhopal,Madhya Pradesh,Central,2026-12-02,19.5,19.7,0.0
-Bhubaneswar,Odisha,East,2026-08-05,28.7,29.0,16.5
+Bhopal,Madhya Pradesh,Central,2026-12-03,20.4,19.7,0.0
 Bhubaneswar,Odisha,East,2026-08-06,27.2,28.7,43.4
 Bhubaneswar,Odisha,East,2026-08-07,27.2,28.4,17.4
 Bhubaneswar,Odisha,East,2026-08-08,28.0,28.3,15.9
@@ -719,7 +718,7 @@ Bhubaneswar,Odisha,East,2026-11-29,23.2,23.9,0.0
 Bhubaneswar,Odisha,East,2026-11-30,24.1,23.6,0.7
 Bhubaneswar,Odisha,East,2026-12-01,24.3,23.4,0.2
 Bhubaneswar,Odisha,East,2026-12-02,24.0,23.3,0.0
-Chandigarh,Chandigarh,North,2026-08-05,28.2,28.7,0.8
+Bhubaneswar,Odisha,East,2026-12-03,23.1,23.3,0.0
 Chandigarh,Chandigarh,North,2026-08-06,26.4,28.4,11.2
 Chandigarh,Chandigarh,North,2026-08-07,27.7,28.2,3.0
 Chandigarh,Chandigarh,North,2026-08-08,28.1,28.0,3.0
@@ -838,8 +837,8 @@ Chandigarh,Chandigarh,North,2026-11-28,16.9,17.2,0.0
 Chandigarh,Chandigarh,North,2026-11-29,17.3,17.1,0.0
 Chandigarh,Chandigarh,North,2026-11-30,17.3,17.0,0.0
 Chandigarh,Chandigarh,North,2026-12-01,16.2,16.8,0.0
-Chandigarh,Chandigarh,North,2026-12-02,16.0,16.7,0.0
-Chennai,Tamil Nadu,South,2026-08-05,29.4,30.5,6.7
+Chandigarh,Chandigarh,North,2026-12-02,16.1,16.7,0.0
+Chandigarh,Chandigarh,North,2026-12-03,17.0,16.7,0.0
 Chennai,Tamil Nadu,South,2026-08-06,29.8,30.1,6.2
 Chennai,Tamil Nadu,South,2026-08-07,28.7,29.7,3.7
 Chennai,Tamil Nadu,South,2026-08-08,29.5,29.6,4.1
@@ -959,7 +958,7 @@ Chennai,Tamil Nadu,South,2026-11-29,25.8,26.6,0.0
 Chennai,Tamil Nadu,South,2026-11-30,25.7,26.5,0.3
 Chennai,Tamil Nadu,South,2026-12-01,26.9,26.6,2.0
 Chennai,Tamil Nadu,South,2026-12-02,27.4,26.7,1.6
-Daman,Dadra and Nagar Haveli and Daman and Diu,West,2026-08-05,27.5,27.4,5.9
+Chennai,Tamil Nadu,South,2026-12-03,27.6,26.7,0.4
 Daman,Dadra and Nagar Haveli and Daman and Diu,West,2026-08-06,27.8,27.5,6.2
 Daman,Dadra and Nagar Haveli and Daman and Diu,West,2026-08-07,28.0,27.6,3.3
 Daman,Dadra and Nagar Haveli and Daman and Diu,West,2026-08-08,28.0,27.7,2.4
@@ -1079,7 +1078,7 @@ Daman,Dadra and Nagar Haveli and Daman and Diu,West,2026-11-29,25.8,25.7,0.0
 Daman,Dadra and Nagar Haveli and Daman and Diu,West,2026-11-30,26.3,25.7,0.0
 Daman,Dadra and Nagar Haveli and Daman and Diu,West,2026-12-01,26.5,25.7,0.0
 Daman,Dadra and Nagar Haveli and Daman and Diu,West,2026-12-02,25.3,25.5,0.0
-Dehradun,Uttarakhand,North,2026-08-05,25.3,26.2,16.9
+Daman,Dadra and Nagar Haveli and Daman and Diu,West,2026-12-03,25.7,25.5,0.0
 Dehradun,Uttarakhand,North,2026-08-06,24.0,25.9,38.0
 Dehradun,Uttarakhand,North,2026-08-07,25.7,25.7,0.7
 Dehradun,Uttarakhand,North,2026-08-08,26.9,25.8,4.6
@@ -1199,7 +1198,7 @@ Dehradun,Uttarakhand,North,2026-11-29,16.2,15.6,0.0
 Dehradun,Uttarakhand,North,2026-11-30,15.3,15.6,0.0
 Dehradun,Uttarakhand,North,2026-12-01,15.5,15.5,0.0
 Dehradun,Uttarakhand,North,2026-12-02,15.0,15.5,0.0
-Dispur,Assam,Northeast,2026-08-05,26.4,27.3,19.1
+Dehradun,Uttarakhand,North,2026-12-03,15.0,15.5,0.0
 Dispur,Assam,Northeast,2026-08-06,29.2,27.6,2.0
 Dispur,Assam,Northeast,2026-08-07,29.3,27.9,3.4
 Dispur,Assam,Northeast,2026-08-08,28.2,28.0,15.3
@@ -1319,7 +1318,7 @@ Dispur,Assam,Northeast,2026-11-29,19.5,20.6,0.0
 Dispur,Assam,Northeast,2026-11-30,19.6,20.3,0.0
 Dispur,Assam,Northeast,2026-12-01,20.0,20.1,0.0
 Dispur,Assam,Northeast,2026-12-02,19.5,19.9,0.0
-Gandhinagar,Gujarat,West,2026-08-05,29.0,28.5,1.6
+Dispur,Assam,Northeast,2026-12-03,19.6,19.8,0.0
 Gandhinagar,Gujarat,West,2026-08-06,29.2,28.4,0.4
 Gandhinagar,Gujarat,West,2026-08-07,29.0,28.4,0.5
 Gandhinagar,Gujarat,West,2026-08-08,29.0,28.8,0.4
@@ -1439,7 +1438,7 @@ Gandhinagar,Gujarat,West,2026-11-29,25.1,24.1,0.0
 Gandhinagar,Gujarat,West,2026-11-30,24.2,24.1,0.0
 Gandhinagar,Gujarat,West,2026-12-01,22.9,23.9,0.0
 Gandhinagar,Gujarat,West,2026-12-02,23.0,23.9,0.0
-Gangtok,Sikkim,Northeast,2026-08-05,20.3,20.6,25.2
+Gandhinagar,Gujarat,West,2026-12-03,23.1,23.9,0.0
 Gangtok,Sikkim,Northeast,2026-08-06,21.1,20.8,7.7
 Gangtok,Sikkim,Northeast,2026-08-07,21.2,20.9,1.2
 Gangtok,Sikkim,Northeast,2026-08-08,20.4,20.9,2.8
@@ -1559,7 +1558,7 @@ Gangtok,Sikkim,Northeast,2026-11-29,13.6,12.8,0.0
 Gangtok,Sikkim,Northeast,2026-11-30,12.7,12.9,0.0
 Gangtok,Sikkim,Northeast,2026-12-01,12.0,12.9,0.0
 Gangtok,Sikkim,Northeast,2026-12-02,11.9,12.8,0.0
-Hyderabad,Telangana,South,2026-08-05,25.8,25.8,3.3
+Gangtok,Sikkim,Northeast,2026-12-03,12.8,12.8,0.0
 Hyderabad,Telangana,South,2026-08-06,26.2,26.1,2.0
 Hyderabad,Telangana,South,2026-08-07,25.7,26.1,1.1
 Hyderabad,Telangana,South,2026-08-08,25.7,26.0,1.1
@@ -1679,7 +1678,7 @@ Hyderabad,Telangana,South,2026-11-29,22.0,24.8,0.0
 Hyderabad,Telangana,South,2026-11-30,21.2,24.0,0.0
 Hyderabad,Telangana,South,2026-12-01,21.6,23.3,0.0
 Hyderabad,Telangana,South,2026-12-02,23.2,23.0,0.0
-Imphal,Manipur,Northeast,2026-08-05,23.4,24.8,24.4
+Hyderabad,Telangana,South,2026-12-03,24.3,22.9,0.2
 Imphal,Manipur,Northeast,2026-08-06,24.6,24.8,2.9
 Imphal,Manipur,Northeast,2026-08-07,24.8,24.8,2.0
 Imphal,Manipur,Northeast,2026-08-08,24.3,24.7,15.0
@@ -1799,7 +1798,7 @@ Imphal,Manipur,Northeast,2026-11-29,16.7,17.6,0.0
 Imphal,Manipur,Northeast,2026-11-30,16.9,17.1,0.0
 Imphal,Manipur,Northeast,2026-12-01,16.6,16.8,0.0
 Imphal,Manipur,Northeast,2026-12-02,16.7,16.6,0.0
-Itanagar,Arunachal Pradesh,Northeast,2026-08-05,26.3,26.4,3.6
+Imphal,Manipur,Northeast,2026-12-03,16.1,16.6,0.0
 Itanagar,Arunachal Pradesh,Northeast,2026-08-06,28.8,26.7,1.3
 Itanagar,Arunachal Pradesh,Northeast,2026-08-07,28.2,27.0,4.5
 Itanagar,Arunachal Pradesh,Northeast,2026-08-08,26.9,27.2,4.9
@@ -1918,8 +1917,8 @@ Itanagar,Arunachal Pradesh,Northeast,2026-11-28,19.1,19.2,0.0
 Itanagar,Arunachal Pradesh,Northeast,2026-11-29,18.7,19.0,0.0
 Itanagar,Arunachal Pradesh,Northeast,2026-11-30,18.6,18.9,0.0
 Itanagar,Arunachal Pradesh,Northeast,2026-12-01,18.4,18.8,0.0
-Itanagar,Arunachal Pradesh,Northeast,2026-12-02,18.5,18.7,0.0
-Jaipur,Rajasthan,North,2026-08-05,27.9,28.3,6.1
+Itanagar,Arunachal Pradesh,Northeast,2026-12-02,18.6,18.7,0.0
+Itanagar,Arunachal Pradesh,Northeast,2026-12-03,17.7,18.6,0.0
 Jaipur,Rajasthan,North,2026-08-06,27.4,28.0,14.0
 Jaipur,Rajasthan,North,2026-08-07,27.1,27.7,1.2
 Jaipur,Rajasthan,North,2026-08-08,27.5,27.6,2.9
@@ -2039,7 +2038,7 @@ Jaipur,Rajasthan,North,2026-11-29,18.8,19.8,0.0
 Jaipur,Rajasthan,North,2026-11-30,18.4,19.5,0.0
 Jaipur,Rajasthan,North,2026-12-01,18.2,19.1,0.0
 Jaipur,Rajasthan,North,2026-12-02,18.1,18.8,0.0
-Kavaratti,Lakshadweep,South,2026-08-05,28.8,28.7,1.3
+Jaipur,Rajasthan,North,2026-12-03,18.2,18.7,0.0
 Kavaratti,Lakshadweep,South,2026-08-06,28.0,28.6,8.5
 Kavaratti,Lakshadweep,South,2026-08-07,27.5,28.4,18.0
 Kavaratti,Lakshadweep,South,2026-08-08,28.4,28.5,2.6
@@ -2159,7 +2158,7 @@ Kavaratti,Lakshadweep,South,2026-11-29,28.8,29.1,0.8
 Kavaratti,Lakshadweep,South,2026-11-30,29.3,29.1,1.4
 Kavaratti,Lakshadweep,South,2026-12-01,29.8,29.1,0.0
 Kavaratti,Lakshadweep,South,2026-12-02,29.6,29.1,0.0
-Kohima,Nagaland,Northeast,2026-08-05,20.6,20.9,16.4
+Kavaratti,Lakshadweep,South,2026-12-03,29.8,29.2,0.6
 Kohima,Nagaland,Northeast,2026-08-06,22.3,21.1,3.3
 Kohima,Nagaland,Northeast,2026-08-07,21.8,21.3,6.8
 Kohima,Nagaland,Northeast,2026-08-08,20.8,21.3,18.8
@@ -2279,7 +2278,7 @@ Kohima,Nagaland,Northeast,2026-11-29,13.7,14.1,0.0
 Kohima,Nagaland,Northeast,2026-11-30,13.5,13.9,0.0
 Kohima,Nagaland,Northeast,2026-12-01,13.0,13.8,0.1
 Kohima,Nagaland,Northeast,2026-12-02,13.0,13.6,0.0
-Kolkata,West Bengal,East,2026-08-05,28.6,28.7,25.9
+Kohima,Nagaland,Northeast,2026-12-03,13.1,13.5,0.0
 Kolkata,West Bengal,East,2026-08-06,27.8,28.7,3.3
 Kolkata,West Bengal,East,2026-08-07,27.2,28.5,21.3
 Kolkata,West Bengal,East,2026-08-08,28.0,28.4,22.2
@@ -2398,8 +2397,8 @@ Kolkata,West Bengal,East,2026-11-28,22.7,23.4,0.0
 Kolkata,West Bengal,East,2026-11-29,23.8,23.2,0.0
 Kolkata,West Bengal,East,2026-11-30,24.1,23.0,0.0
 Kolkata,West Bengal,East,2026-12-01,23.7,22.9,0.0
-Kolkata,West Bengal,East,2026-12-02,22.8,23.0,0.0
-Leh,Ladakh,North,2026-08-05,15.5,15.9,1.4
+Kolkata,West Bengal,East,2026-12-02,22.9,23.0,0.0
+Kolkata,West Bengal,East,2026-12-03,21.4,22.9,0.0
 Leh,Ladakh,North,2026-08-06,15.9,15.8,0.7
 Leh,Ladakh,North,2026-08-07,14.9,15.6,3.8
 Leh,Ladakh,North,2026-08-08,14.3,15.6,1.7
@@ -2519,7 +2518,7 @@ Leh,Ladakh,North,2026-11-29,1.3,1.0,0.0
 Leh,Ladakh,North,2026-11-30,0.7,1.3,0.0
 Leh,Ladakh,North,2026-12-01,0.6,1.3,0.0
 Leh,Ladakh,North,2026-12-02,1.5,1.3,0.0
-Lucknow,Uttar Pradesh,North,2026-08-05,28.2,29.3,31.0
+Leh,Ladakh,North,2026-12-03,-0.4,1.1,2.4
 Lucknow,Uttar Pradesh,North,2026-08-06,27.1,28.8,28.1
 Lucknow,Uttar Pradesh,North,2026-08-07,29.1,28.7,2.2
 Lucknow,Uttar Pradesh,North,2026-08-08,29.6,28.7,4.1
@@ -2639,7 +2638,7 @@ Lucknow,Uttar Pradesh,North,2026-11-29,18.5,19.2,0.0
 Lucknow,Uttar Pradesh,North,2026-11-30,18.7,19.0,0.0
 Lucknow,Uttar Pradesh,North,2026-12-01,18.6,18.9,0.0
 Lucknow,Uttar Pradesh,North,2026-12-02,18.6,18.7,0.0
-Mumbai,Maharashtra,West,2026-08-05,27.0,27.4,14.6
+Lucknow,Uttar Pradesh,North,2026-12-03,18.5,18.7,0.0
 Mumbai,Maharashtra,West,2026-08-06,27.6,27.4,10.1
 Mumbai,Maharashtra,West,2026-08-07,27.9,27.5,7.0
 Mumbai,Maharashtra,West,2026-08-08,27.7,27.5,5.9
@@ -2759,7 +2758,7 @@ Mumbai,Maharashtra,West,2026-11-29,27.9,28.1,0.0
 Mumbai,Maharashtra,West,2026-11-30,28.2,28.1,0.0
 Mumbai,Maharashtra,West,2026-12-01,28.0,27.9,0.0
 Mumbai,Maharashtra,West,2026-12-02,27.1,27.7,0.0
-New Delhi,Delhi,North,2026-08-05,28.8,29.0,4.9
+Mumbai,Maharashtra,West,2026-12-03,27.2,27.6,0.0
 New Delhi,Delhi,North,2026-08-06,27.2,28.6,10.3
 New Delhi,Delhi,North,2026-08-07,26.5,28.2,60.5
 New Delhi,Delhi,North,2026-08-08,28.3,28.1,26.4
@@ -2879,7 +2878,7 @@ New Delhi,Delhi,North,2026-11-29,17.9,18.4,0.0
 New Delhi,Delhi,North,2026-11-30,18.2,18.3,0.0
 New Delhi,Delhi,North,2026-12-01,17.9,18.3,0.0
 New Delhi,Delhi,North,2026-12-02,17.8,18.2,0.0
-Panaji,Goa,West,2026-08-05,26.2,26.3,32.6
+New Delhi,Delhi,North,2026-12-03,17.7,18.1,0.0
 Panaji,Goa,West,2026-08-06,25.9,26.1,24.8
 Panaji,Goa,West,2026-08-07,26.3,26.1,17.2
 Panaji,Goa,West,2026-08-08,25.9,26.0,17.6
@@ -2999,7 +2998,7 @@ Panaji,Goa,West,2026-11-29,29.1,28.9,0.3
 Panaji,Goa,West,2026-11-30,28.4,29.0,0.0
 Panaji,Goa,West,2026-12-01,26.9,28.7,0.0
 Panaji,Goa,West,2026-12-02,28.2,28.5,0.0
-Patna,Bihar,East,2026-08-05,28.4,29.4,38.0
+Panaji,Goa,West,2026-12-03,29.1,28.5,0.0
 Patna,Bihar,East,2026-08-06,28.3,29.3,11.6
 Patna,Bihar,East,2026-08-07,29.6,29.3,2.3
 Patna,Bihar,East,2026-08-08,29.8,29.3,2.1
@@ -3119,7 +3118,7 @@ Patna,Bihar,East,2026-11-29,20.3,20.2,0.0
 Patna,Bihar,East,2026-11-30,20.0,19.8,0.0
 Patna,Bihar,East,2026-12-01,19.5,19.7,0.0
 Patna,Bihar,East,2026-12-02,19.4,19.6,0.0
-Puducherry,Puducherry,South,2026-08-05,29.7,30.2,1.6
+Patna,Bihar,East,2026-12-03,18.6,19.5,0.0
 Puducherry,Puducherry,South,2026-08-06,29.9,30.0,1.9
 Puducherry,Puducherry,South,2026-08-07,28.9,29.7,3.8
 Puducherry,Puducherry,South,2026-08-08,29.6,29.5,3.7
@@ -3239,7 +3238,7 @@ Puducherry,Puducherry,South,2026-11-29,26.5,26.7,0.2
 Puducherry,Puducherry,South,2026-11-30,26.1,26.7,0.2
 Puducherry,Puducherry,South,2026-12-01,26.6,26.8,2.6
 Puducherry,Puducherry,South,2026-12-02,27.1,26.9,2.3
-Raipur,Chhattisgarh,Central,2026-08-05,27.3,27.9,8.7
+Puducherry,Puducherry,South,2026-12-03,27.2,26.8,3.4
 Raipur,Chhattisgarh,Central,2026-08-06,27.5,28.2,6.4
 Raipur,Chhattisgarh,Central,2026-08-07,26.2,27.9,11.0
 Raipur,Chhattisgarh,Central,2026-08-08,26.1,27.6,28.4
@@ -3359,7 +3358,7 @@ Raipur,Chhattisgarh,Central,2026-11-29,18.9,21.3,0.0
 Raipur,Chhattisgarh,Central,2026-11-30,19.9,20.7,0.0
 Raipur,Chhattisgarh,Central,2026-12-01,21.7,20.5,0.0
 Raipur,Chhattisgarh,Central,2026-12-02,21.8,20.4,0.0
-Ranchi,Jharkhand,East,2026-08-05,25.3,25.6,23.8
+Raipur,Chhattisgarh,Central,2026-12-03,21.7,20.5,0.0
 Ranchi,Jharkhand,East,2026-08-06,25.0,25.6,14.5
 Ranchi,Jharkhand,East,2026-08-07,24.9,25.6,11.1
 Ranchi,Jharkhand,East,2026-08-08,24.3,25.4,7.7
@@ -3479,7 +3478,7 @@ Ranchi,Jharkhand,East,2026-11-29,16.9,17.6,0.0
 Ranchi,Jharkhand,East,2026-11-30,18.0,17.3,1.6
 Ranchi,Jharkhand,East,2026-12-01,19.1,17.3,0.0
 Ranchi,Jharkhand,East,2026-12-02,18.5,17.4,0.0
-Shillong,Meghalaya,Northeast,2026-08-05,20.1,21.5,43.3
+Ranchi,Jharkhand,East,2026-12-03,17.6,17.5,0.0
 Shillong,Meghalaya,Northeast,2026-08-06,21.5,21.5,3.3
 Shillong,Meghalaya,Northeast,2026-08-07,22.2,21.6,1.4
 Shillong,Meghalaya,Northeast,2026-08-08,21.8,21.6,1.9
@@ -3599,7 +3598,7 @@ Shillong,Meghalaya,Northeast,2026-11-29,15.5,14.9,0.0
 Shillong,Meghalaya,Northeast,2026-11-30,14.6,14.9,0.0
 Shillong,Meghalaya,Northeast,2026-12-01,13.6,14.7,1.2
 Shillong,Meghalaya,Northeast,2026-12-02,13.7,14.5,0.0
-Shimla,Himachal Pradesh,North,2026-08-05,16.8,17.1,4.9
+Shillong,Meghalaya,Northeast,2026-12-03,13.2,14.4,0.0
 Shimla,Himachal Pradesh,North,2026-08-06,17.0,17.0,6.5
 Shimla,Himachal Pradesh,North,2026-08-07,17.1,17.0,4.8
 Shimla,Himachal Pradesh,North,2026-08-08,17.7,17.1,6.0
@@ -3719,7 +3718,7 @@ Shimla,Himachal Pradesh,North,2026-11-29,8.4,7.7,0.0
 Shimla,Himachal Pradesh,North,2026-11-30,7.4,7.7,0.0
 Shimla,Himachal Pradesh,North,2026-12-01,7.3,7.5,0.0
 Shimla,Himachal Pradesh,North,2026-12-02,7.0,7.4,0.0
-Sri Vijaya Puram,Andaman and Nicobar Islands,East,2026-08-05,27.0,27.5,17.5
+Shimla,Himachal Pradesh,North,2026-12-03,7.4,7.4,0.3
 Sri Vijaya Puram,Andaman and Nicobar Islands,East,2026-08-06,26.2,27.3,29.3
 Sri Vijaya Puram,Andaman and Nicobar Islands,East,2026-08-07,26.7,27.1,9.1
 Sri Vijaya Puram,Andaman and Nicobar Islands,East,2026-08-08,27.5,27.1,16.0
@@ -3839,7 +3838,7 @@ Sri Vijaya Puram,Andaman and Nicobar Islands,East,2026-11-29,28.7,27.9,2.6
 Sri Vijaya Puram,Andaman and Nicobar Islands,East,2026-11-30,29.0,27.9,0.7
 Sri Vijaya Puram,Andaman and Nicobar Islands,East,2026-12-01,27.4,27.9,9.7
 Sri Vijaya Puram,Andaman and Nicobar Islands,East,2026-12-02,28.2,27.9,4.3
-Srinagar,Jammu and Kashmir,North,2026-08-05,23.4,23.2,0.0
+Sri Vijaya Puram,Andaman and Nicobar Islands,East,2026-12-03,28.6,28.2,2.1
 Srinagar,Jammu and Kashmir,North,2026-08-06,21.8,23.0,11.2
 Srinagar,Jammu and Kashmir,North,2026-08-07,22.2,22.9,0.6
 Srinagar,Jammu and Kashmir,North,2026-08-08,20.9,22.6,6.1
@@ -3959,7 +3958,7 @@ Srinagar,Jammu and Kashmir,North,2026-11-29,6.8,6.3,0.0
 Srinagar,Jammu and Kashmir,North,2026-11-30,6.6,6.4,0.0
 Srinagar,Jammu and Kashmir,North,2026-12-01,6.2,6.4,0.0
 Srinagar,Jammu and Kashmir,North,2026-12-02,7.5,6.6,0.0
-Thiruvananthapuram,Kerala,South,2026-08-05,26.0,25.7,8.5
+Srinagar,Jammu and Kashmir,North,2026-12-03,7.0,6.7,0.0
 Thiruvananthapuram,Kerala,South,2026-08-06,25.0,25.5,13.4
 Thiruvananthapuram,Kerala,South,2026-08-07,25.3,25.3,11.2
 Thiruvananthapuram,Kerala,South,2026-08-08,24.8,25.3,8.1
@@ -4079,3 +4078,4 @@ Thiruvananthapuram,Kerala,South,2026-11-29,27.3,27.3,1.5
 Thiruvananthapuram,Kerala,South,2026-11-30,27.4,27.2,0.0
 Thiruvananthapuram,Kerala,South,2026-12-01,27.7,27.1,0.0
 Thiruvananthapuram,Kerala,South,2026-12-02,28.3,27.3,1.3
+Thiruvananthapuram,Kerala,South,2026-12-03,28.6,27.7,0.3
